@@ -122,6 +122,7 @@ Solutions and practice problems for competitive programming contests.
 | [0071-simplify-path](https://github.com/lidyademerw/competitive-programming/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/lidyademerw/competitive-programming/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/lidyademerw/competitive-programming/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/lidyademerw/competitive-programming/tree/master/0131-palindrome-partitioning) |
 | [0224-basic-calculator](https://github.com/lidyademerw/competitive-programming/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/lidyademerw/competitive-programming/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/lidyademerw/competitive-programming/tree/master/0257-binary-tree-paths) |
@@ -568,6 +569,7 @@ Solutions and practice problems for competitive programming contests.
 | [0118-pascals-triangle](https://github.com/lidyademerw/competitive-programming/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lidyademerw/competitive-programming/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/lidyademerw/competitive-programming/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/lidyademerw/competitive-programming/tree/master/0152-maximum-product-subarray) |
 | [0279-perfect-squares](https://github.com/lidyademerw/competitive-programming/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/lidyademerw/competitive-programming/tree/master/0300-longest-increasing-subsequence) |
@@ -700,6 +702,7 @@ Solutions and practice problems for competitive programming contests.
 | [0079-word-search](https://github.com/lidyademerw/competitive-programming/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0113-path-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/lidyademerw/competitive-programming/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/lidyademerw/competitive-programming/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/lidyademerw/competitive-programming/tree/master/0257-binary-tree-paths) |
 | [0357-count-numbers-with-unique-digits](https://github.com/lidyademerw/competitive-programming/tree/master/0357-count-numbers-with-unique-digits) |
