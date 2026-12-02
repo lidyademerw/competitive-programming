@@ -121,6 +121,7 @@ Solutions and practice problems for competitive programming contests.
 | [0058-length-of-last-word](https://github.com/lidyademerw/competitive-programming/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/lidyademerw/competitive-programming/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/lidyademerw/competitive-programming/tree/master/0079-word-search) |
+| [0093-restore-ip-addresses](https://github.com/lidyademerw/competitive-programming/tree/master/0093-restore-ip-addresses) |
 | [0125-valid-palindrome](https://github.com/lidyademerw/competitive-programming/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/lidyademerw/competitive-programming/tree/master/0131-palindrome-partitioning) |
 | [0224-basic-calculator](https://github.com/lidyademerw/competitive-programming/tree/master/0224-basic-calculator) |
@@ -701,6 +702,7 @@ Solutions and practice problems for competitive programming contests.
 | [0078-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/lidyademerw/competitive-programming/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/lidyademerw/competitive-programming/tree/master/0093-restore-ip-addresses) |
 | [0113-path-sum-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/lidyademerw/competitive-programming/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/lidyademerw/competitive-programming/tree/master/0216-combination-sum-iii) |
