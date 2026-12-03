@@ -292,6 +292,7 @@ Solutions and practice problems for competitive programming contests.
 | [0643-maximum-average-subarray-i](https://github.com/lidyademerw/competitive-programming/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/lidyademerw/competitive-programming/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/lidyademerw/competitive-programming/tree/master/0682-baseball-game) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0735-asteroid-collision](https://github.com/lidyademerw/competitive-programming/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/lidyademerw/competitive-programming/tree/master/0739-daily-temperatures) |
 | [0877-stone-game](https://github.com/lidyademerw/competitive-programming/tree/master/0877-stone-game) |
@@ -470,6 +471,7 @@ Solutions and practice problems for competitive programming contests.
 | [0371-sum-of-two-integers](https://github.com/lidyademerw/competitive-programming/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/lidyademerw/competitive-programming/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/lidyademerw/competitive-programming/tree/master/0645-set-mismatch) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0779-k-th-symbol-in-grammar](https://github.com/lidyademerw/competitive-programming/tree/master/0779-k-th-symbol-in-grammar) |
 | [2351-first-letter-to-appear-twice](https://github.com/lidyademerw/competitive-programming/tree/master/2351-first-letter-to-appear-twice) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/lidyademerw/competitive-programming/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -577,11 +579,13 @@ Solutions and practice problems for competitive programming contests.
 | [0357-count-numbers-with-unique-digits](https://github.com/lidyademerw/competitive-programming/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/lidyademerw/competitive-programming/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/lidyademerw/competitive-programming/tree/master/0509-fibonacci-number) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0877-stone-game](https://github.com/lidyademerw/competitive-programming/tree/master/0877-stone-game) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/lidyademerw/competitive-programming/tree/master/0509-fibonacci-number) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -708,6 +712,7 @@ Solutions and practice problems for competitive programming contests.
 | [0216-combination-sum-iii](https://github.com/lidyademerw/competitive-programming/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/lidyademerw/competitive-programming/tree/master/0257-binary-tree-paths) |
 | [0357-count-numbers-with-unique-digits](https://github.com/lidyademerw/competitive-programming/tree/master/0357-count-numbers-with-unique-digits) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1219-path-with-maximum-gold](https://github.com/lidyademerw/competitive-programming/tree/master/1219-path-with-maximum-gold) |
 ## Breadth-First Search
 |  |
@@ -1002,4 +1007,8 @@ Solutions and practice problems for competitive programming contests.
 | ------- |
 | [0051-n-queens](https://github.com/lidyademerw/competitive-programming/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0052-n-queens-ii) |
+## Bitmask
+|  |
+| ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 <!---LeetCode Topics End-->
