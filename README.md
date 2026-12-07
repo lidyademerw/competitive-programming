@@ -1025,4 +1025,8 @@ Solutions and practice problems for competitive programming contests.
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/lidyademerw/competitive-programming/tree/master/0852-peak-index-in-a-mountain-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/lidyademerw/competitive-programming/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
