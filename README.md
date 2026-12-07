@@ -210,6 +210,7 @@ Solutions and practice problems for competitive programming contests.
 | [0367-valid-perfect-square](https://github.com/lidyademerw/competitive-programming/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/lidyademerw/competitive-programming/tree/master/0374-guess-number-higher-or-lower) |
 | [0456-132-pattern](https://github.com/lidyademerw/competitive-programming/tree/master/0456-132-pattern) |
+| [0540-single-element-in-a-sorted-array](https://github.com/lidyademerw/competitive-programming/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/lidyademerw/competitive-programming/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/lidyademerw/competitive-programming/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/lidyademerw/competitive-programming/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -292,6 +293,7 @@ Solutions and practice problems for competitive programming contests.
 | [0496-next-greater-element-i](https://github.com/lidyademerw/competitive-programming/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/lidyademerw/competitive-programming/tree/master/0506-relative-ranks) |
+| [0540-single-element-in-a-sorted-array](https://github.com/lidyademerw/competitive-programming/tree/master/0540-single-element-in-a-sorted-array) |
 | [0561-array-partition](https://github.com/lidyademerw/competitive-programming/tree/master/0561-array-partition) |
 | [0622-design-circular-queue](https://github.com/lidyademerw/competitive-programming/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lidyademerw/competitive-programming/tree/master/0628-maximum-product-of-three-numbers) |
