@@ -2,22 +2,22 @@ class Solution:
     def merge(self, nums1: List[int], m: int, nums2: List[int], n: int) -> None:
         p1=m-1
         p2=n-1
-        insert=len(nums1)-1
+        i=len(nums1)-1
         while p1>=0 and p2>=0:
-            n1,n2=nums1[p1],nums2[p2]
+            n1=nums1[p1]
+            n2=nums2[p2]
             if n1 > n2:
-                nums1[insert]=n1
+                nums1[i]=n1
                 p1-=1
-                insert-=1
+                i-=1
             else:
-                nums1[insert]=n2
+                nums1[i]=n2
                 p2-=1
-                insert-=1
-
-        while p2 >=0: # if p2 have remaining element   
-            nums1[insert]=nums2[p2]
+                i-=1
+        while p2 >=0:
+            nums1[i]=nums2[p2]
             p2-=1
-            insert-=1
+            i-=1
 
 
         
