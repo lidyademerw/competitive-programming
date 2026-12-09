@@ -3,12 +3,16 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        for i in range(len(nums)):
-            for j in range(i,len(nums)):
-                if nums[i]>nums[j]: 
-                    nums[j],nums[i]=nums[i],nums[j]
-                    
-        return nums
+        count=Counter(nums)
+        i=0
+        for x in [0,1,2]:
+            for _ in range(count[x]):
+                nums[i]=x
+                i+=1
+
+
+        
+
               
             
 
