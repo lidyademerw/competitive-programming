@@ -1038,6 +1038,7 @@ Solutions and practice problems for competitive programming contests.
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/lidyademerw/competitive-programming/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/lidyademerw/competitive-programming/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
