@@ -37,6 +37,7 @@ Solutions and practice problems for competitive programming contests.
 | [0728-self-dividing-numbers](https://github.com/lidyademerw/competitive-programming/tree/master/0728-self-dividing-numbers) |
 | [0779-k-th-symbol-in-grammar](https://github.com/lidyademerw/competitive-programming/tree/master/0779-k-th-symbol-in-grammar) |
 | [0877-stone-game](https://github.com/lidyademerw/competitive-programming/tree/master/0877-stone-game) |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 | [0989-add-to-array-form-of-integer](https://github.com/lidyademerw/competitive-programming/tree/master/0989-add-to-array-form-of-integer) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/lidyademerw/competitive-programming/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/lidyademerw/competitive-programming/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -313,6 +314,7 @@ Solutions and practice problems for competitive programming contests.
 | [0896-monotonic-array](https://github.com/lidyademerw/competitive-programming/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/lidyademerw/competitive-programming/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/lidyademerw/competitive-programming/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/lidyademerw/competitive-programming/tree/master/0989-add-to-array-form-of-integer) |
 | [1002-find-common-characters](https://github.com/lidyademerw/competitive-programming/tree/master/1002-find-common-characters) |
@@ -454,6 +456,7 @@ Solutions and practice problems for competitive programming contests.
 | [0645-set-mismatch](https://github.com/lidyademerw/competitive-programming/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/lidyademerw/competitive-programming/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/lidyademerw/competitive-programming/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lidyademerw/competitive-programming/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -521,6 +524,7 @@ Solutions and practice problems for competitive programming contests.
 | [0347-top-k-frequent-elements](https://github.com/lidyademerw/competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0372-super-pow](https://github.com/lidyademerw/competitive-programming/tree/master/0372-super-pow) |
 | [0912-sort-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/lidyademerw/competitive-programming/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Counting
 |  |
@@ -632,6 +636,7 @@ Solutions and practice problems for competitive programming contests.
 | [0347-top-k-frequent-elements](https://github.com/lidyademerw/competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/lidyademerw/competitive-programming/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Bucket Sort
 |  |
@@ -643,6 +648,7 @@ Solutions and practice problems for competitive programming contests.
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/lidyademerw/competitive-programming/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 ## Union-Find
 |  |
 | ------- |
@@ -1048,4 +1054,12 @@ Solutions and practice problems for competitive programming contests.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/lidyademerw/competitive-programming/tree/master/0075-sort-colors) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
