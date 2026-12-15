@@ -272,6 +272,7 @@ Solutions and practice problems for competitive programming contests.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/lidyademerw/competitive-programming/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lidyademerw/competitive-programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/lidyademerw/competitive-programming/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/lidyademerw/competitive-programming/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/lidyademerw/competitive-programming/tree/master/0216-combination-sum-iii) |
@@ -653,6 +654,7 @@ Solutions and practice problems for competitive programming contests.
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/lidyademerw/competitive-programming/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/lidyademerw/competitive-programming/tree/master/0547-number-of-provinces) |
 ## Counting Sort
 |  |
@@ -752,6 +754,7 @@ Solutions and practice problems for competitive programming contests.
 | [0111-minimum-depth-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/lidyademerw/competitive-programming/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/lidyademerw/competitive-programming/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/lidyademerw/competitive-programming/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/lidyademerw/competitive-programming/tree/master/0404-sum-of-left-leaves) |
@@ -921,6 +924,7 @@ Solutions and practice problems for competitive programming contests.
 | [0129-sum-root-to-leaf-numbers](https://github.com/lidyademerw/competitive-programming/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/lidyademerw/competitive-programming/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/lidyademerw/competitive-programming/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/lidyademerw/competitive-programming/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -1029,6 +1033,7 @@ Solutions and practice problems for competitive programming contests.
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/lidyademerw/competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/lidyademerw/competitive-programming/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0240-search-a-2d-matrix-ii) |
 | [1219-path-with-maximum-gold](https://github.com/lidyademerw/competitive-programming/tree/master/1219-path-with-maximum-gold) |
 ## Algorithm X
