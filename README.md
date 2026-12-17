@@ -331,6 +331,7 @@ Solutions and practice problems for competitive programming contests.
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lidyademerw/competitive-programming/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/lidyademerw/competitive-programming/tree/master/1480-running-sum-of-1d-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/lidyademerw/competitive-programming/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/lidyademerw/competitive-programming/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/lidyademerw/competitive-programming/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1598-crawler-log-folder](https://github.com/lidyademerw/competitive-programming/tree/master/1598-crawler-log-folder) |
@@ -656,6 +657,7 @@ Solutions and practice problems for competitive programming contests.
 | [0128-longest-consecutive-sequence](https://github.com/lidyademerw/competitive-programming/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/lidyademerw/competitive-programming/tree/master/0547-number-of-provinces) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Counting Sort
 |  |
 | ------- |
@@ -769,6 +771,7 @@ Solutions and practice problems for competitive programming contests.
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Segment Tree
 |  |
@@ -948,6 +951,7 @@ Solutions and practice problems for competitive programming contests.
 | [0814-binary-tree-pruning](https://github.com/lidyademerw/competitive-programming/tree/master/0814-binary-tree-pruning) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -1036,6 +1040,7 @@ Solutions and practice problems for competitive programming contests.
 | [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0240-search-a-2d-matrix-ii) |
 | [1219-path-with-maximum-gold](https://github.com/lidyademerw/competitive-programming/tree/master/1219-path-with-maximum-gold) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Algorithm X
 |  |
 | ------- |
