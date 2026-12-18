@@ -206,6 +206,7 @@ Solutions and practice problems for competitive programming contests.
 | [0268-missing-number](https://github.com/lidyademerw/competitive-programming/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/lidyademerw/competitive-programming/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/lidyademerw/competitive-programming/tree/master/0300-longest-increasing-subsequence) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0349-intersection-of-two-arrays](https://github.com/lidyademerw/competitive-programming/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/lidyademerw/competitive-programming/tree/master/0367-valid-perfect-square) |
@@ -285,6 +286,7 @@ Solutions and practice problems for competitive programming contests.
 | [0283-move-zeroes](https://github.com/lidyademerw/competitive-programming/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/lidyademerw/competitive-programming/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/lidyademerw/competitive-programming/tree/master/0300-longest-increasing-subsequence) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0334-increasing-triplet-subsequence](https://github.com/lidyademerw/competitive-programming/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/lidyademerw/competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/lidyademerw/competitive-programming/tree/master/0349-intersection-of-two-arrays) |
@@ -524,6 +526,7 @@ Solutions and practice problems for competitive programming contests.
 | [0169-majority-element](https://github.com/lidyademerw/competitive-programming/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0240-search-a-2d-matrix-ii) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0347-top-k-frequent-elements](https://github.com/lidyademerw/competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0372-super-pow](https://github.com/lidyademerw/competitive-programming/tree/master/0372-super-pow) |
 | [0912-sort-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0912-sort-an-array) |
@@ -778,12 +781,14 @@ Solutions and practice problems for competitive programming contests.
 ## Segment Tree
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/lidyademerw/competitive-programming/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Merge Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/lidyademerw/competitive-programming/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/lidyademerw/competitive-programming/tree/master/0148-sort-list) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0912-sort-an-array](https://github.com/lidyademerw/competitive-programming/tree/master/0912-sort-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/lidyademerw/competitive-programming/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Game Theory
@@ -867,6 +872,7 @@ Solutions and practice problems for competitive programming contests.
 ## Ordered Set
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0456-132-pattern](https://github.com/lidyademerw/competitive-programming/tree/master/0456-132-pattern) |
 ## Tree
 |  |
@@ -1087,4 +1093,12 @@ Solutions and practice problems for competitive programming contests.
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/lidyademerw/competitive-programming/tree/master/0023-merge-k-sorted-lists) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Treap
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
 <!---LeetCode Topics End-->
