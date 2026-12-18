@@ -15,22 +15,24 @@ class Solution:
             slow=slow.next
             fast=fast.next.next
         prev.next=None
-        x=self.sortList(head)
-        y=self.sortList(slow)
+        left=self.sortList(head)
+        right=self.sortList(slow)
+        return self.merge(left,right)
+    def merge(self,left,right):
         dummy=ListNode()
         tail=dummy
-        while x is not None  and y is not None:
-            if  x.val <  y.val:
-                tail.next=x
-                x= x.next
+        while left is not None  and right is not None:
+            if  left.val <  right.val:
+                tail.next=left
+                left= left.next
             else:
-                tail.next = y
-                y= y.next
+                tail.next = right
+                right= right.next
             tail=tail.next
-        if  x:
-            tail.next = x
+        if  left:
+            tail.next = left
         else:
-            tail.next = y
+            tail.next = right
         return dummy.next
 
         
