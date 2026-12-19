@@ -81,6 +81,7 @@ Solutions and practice problems for competitive programming contests.
 | [0142-linked-list-cycle-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/lidyademerw/competitive-programming/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/lidyademerw/competitive-programming/tree/master/0148-sort-list) |
+| [0151-reverse-words-in-a-string](https://github.com/lidyademerw/competitive-programming/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/lidyademerw/competitive-programming/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lidyademerw/competitive-programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/lidyademerw/competitive-programming/tree/master/0234-palindrome-linked-list) |
@@ -126,6 +127,7 @@ Solutions and practice problems for competitive programming contests.
 | [0093-restore-ip-addresses](https://github.com/lidyademerw/competitive-programming/tree/master/0093-restore-ip-addresses) |
 | [0125-valid-palindrome](https://github.com/lidyademerw/competitive-programming/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/lidyademerw/competitive-programming/tree/master/0131-palindrome-partitioning) |
+| [0151-reverse-words-in-a-string](https://github.com/lidyademerw/competitive-programming/tree/master/0151-reverse-words-in-a-string) |
 | [0224-basic-calculator](https://github.com/lidyademerw/competitive-programming/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/lidyademerw/competitive-programming/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/lidyademerw/competitive-programming/tree/master/0257-binary-tree-paths) |
