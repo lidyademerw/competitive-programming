@@ -1105,4 +1105,8 @@ Solutions and practice problems for competitive programming contests.
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/lidyademerw/competitive-programming/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/lidyademerw/competitive-programming/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
