@@ -1,18 +1,18 @@
 class Solution:
     def maxArea(self, height: List[int]) -> int:
-        i=0
-        right=len(height)-1
-        maxArea=0
-        while i<right:
-            w=right-i
-            length=min(height[i],height[right])
-            area=w*length
-            maxArea=max(maxArea,area)
-            if height[i]<height[right]:
-                i+=1
+        n=len(height)
+        p1=0
+        p2=n-1
+        area=0
+        while p1<p2:
+            area=max(area,(min(height[p1],height[p2])*(p2-p1)))
+            if height[p1]<height[p2]:
+                p1+=1
             else:
-                right-=1
-        return maxArea
+                p2-=1
+        return area
+
+
 
 
         
