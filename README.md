@@ -307,6 +307,7 @@ Solutions and practice problems for competitive programming contests.
 | [0503-next-greater-element-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/lidyademerw/competitive-programming/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lidyademerw/competitive-programming/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/lidyademerw/competitive-programming/tree/master/0542-01-matrix) |
 | [0561-array-partition](https://github.com/lidyademerw/competitive-programming/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/lidyademerw/competitive-programming/tree/master/0605-can-place-flowers) |
 | [0622-design-circular-queue](https://github.com/lidyademerw/competitive-programming/tree/master/0622-design-circular-queue) |
@@ -619,6 +620,7 @@ Solutions and practice problems for competitive programming contests.
 | [0392-is-subsequence](https://github.com/lidyademerw/competitive-programming/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/lidyademerw/competitive-programming/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/lidyademerw/competitive-programming/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/lidyademerw/competitive-programming/tree/master/0542-01-matrix) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0877-stone-game](https://github.com/lidyademerw/competitive-programming/tree/master/0877-stone-game) |
 ## Memoization
@@ -778,6 +780,7 @@ Solutions and practice problems for competitive programming contests.
 | [0429-n-ary-tree-level-order-traversal](https://github.com/lidyademerw/competitive-programming/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0513-find-bottom-left-tree-value](https://github.com/lidyademerw/competitive-programming/tree/master/0513-find-bottom-left-tree-value) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/lidyademerw/competitive-programming/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0542-01-matrix](https://github.com/lidyademerw/competitive-programming/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/lidyademerw/competitive-programming/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -1062,6 +1065,7 @@ Solutions and practice problems for competitive programming contests.
 | [0079-word-search](https://github.com/lidyademerw/competitive-programming/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/lidyademerw/competitive-programming/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/lidyademerw/competitive-programming/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/lidyademerw/competitive-programming/tree/master/0994-rotting-oranges) |
 | [1219-path-with-maximum-gold](https://github.com/lidyademerw/competitive-programming/tree/master/1219-path-with-maximum-gold) |
