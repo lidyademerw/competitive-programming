@@ -328,6 +328,7 @@ Solutions and practice problems for competitive programming contests.
 | [0973-k-closest-points-to-origin](https://github.com/lidyademerw/competitive-programming/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/lidyademerw/competitive-programming/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/lidyademerw/competitive-programming/tree/master/0989-add-to-array-form-of-integer) |
+| [0994-rotting-oranges](https://github.com/lidyademerw/competitive-programming/tree/master/0994-rotting-oranges) |
 | [1002-find-common-characters](https://github.com/lidyademerw/competitive-programming/tree/master/1002-find-common-characters) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/lidyademerw/competitive-programming/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/lidyademerw/competitive-programming/tree/master/1019-next-greater-node-in-linked-list) |
@@ -784,6 +785,7 @@ Solutions and practice problems for competitive programming contests.
 | [0733-flood-fill](https://github.com/lidyademerw/competitive-programming/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lidyademerw/competitive-programming/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/lidyademerw/competitive-programming/tree/master/0994-rotting-oranges) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
@@ -1061,6 +1063,7 @@ Solutions and practice problems for competitive programming contests.
 | [0200-number-of-islands](https://github.com/lidyademerw/competitive-programming/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lidyademerw/competitive-programming/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/lidyademerw/competitive-programming/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/lidyademerw/competitive-programming/tree/master/0994-rotting-oranges) |
 | [1219-path-with-maximum-gold](https://github.com/lidyademerw/competitive-programming/tree/master/1219-path-with-maximum-gold) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Algorithm X
