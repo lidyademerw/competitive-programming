@@ -939,6 +939,7 @@ Solutions and practice problems for competitive programming contests.
 | [0701-insert-into-a-binary-search-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lidyademerw/competitive-programming/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/lidyademerw/competitive-programming/tree/master/0814-binary-tree-pruning) |
+| [0872-leaf-similar-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0872-leaf-similar-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -984,6 +985,7 @@ Solutions and practice problems for competitive programming contests.
 | [0733-flood-fill](https://github.com/lidyademerw/competitive-programming/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lidyademerw/competitive-programming/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/lidyademerw/competitive-programming/tree/master/0814-binary-tree-pruning) |
+| [0872-leaf-similar-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0872-leaf-similar-trees) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
@@ -1029,6 +1031,7 @@ Solutions and practice problems for competitive programming contests.
 | [0701-insert-into-a-binary-search-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lidyademerw/competitive-programming/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/lidyademerw/competitive-programming/tree/master/0814-binary-tree-pruning) |
+| [0872-leaf-similar-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0872-leaf-similar-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
