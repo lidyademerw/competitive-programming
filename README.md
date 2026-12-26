@@ -625,6 +625,7 @@ Solutions and practice problems for competitive programming contests.
 | [0542-01-matrix](https://github.com/lidyademerw/competitive-programming/tree/master/0542-01-matrix) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0877-stone-game](https://github.com/lidyademerw/competitive-programming/tree/master/0877-stone-game) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Memoization
 |  |
 | ------- |
@@ -943,6 +944,7 @@ Solutions and practice problems for competitive programming contests.
 | [0872-leaf-similar-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0872-leaf-similar-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Depth-First Search
@@ -989,6 +991,7 @@ Solutions and practice problems for competitive programming contests.
 | [0841-keys-and-rooms](https://github.com/lidyademerw/competitive-programming/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0872-leaf-similar-trees) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
@@ -1036,6 +1039,7 @@ Solutions and practice problems for competitive programming contests.
 | [0872-leaf-similar-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0872-leaf-similar-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Search Tree
@@ -1065,6 +1069,7 @@ Solutions and practice problems for competitive programming contests.
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0543-diameter-of-binary-tree) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
