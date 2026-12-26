@@ -792,6 +792,7 @@ Solutions and practice problems for competitive programming contests.
 | [0662-maximum-width-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/lidyademerw/competitive-programming/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lidyademerw/competitive-programming/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0841-keys-and-rooms](https://github.com/lidyademerw/competitive-programming/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/lidyademerw/competitive-programming/tree/master/0994-rotting-oranges) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
@@ -985,6 +986,7 @@ Solutions and practice problems for competitive programming contests.
 | [0733-flood-fill](https://github.com/lidyademerw/competitive-programming/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lidyademerw/competitive-programming/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/lidyademerw/competitive-programming/tree/master/0814-binary-tree-pruning) |
+| [0841-keys-and-rooms](https://github.com/lidyademerw/competitive-programming/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/lidyademerw/competitive-programming/tree/master/0872-leaf-similar-trees) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -1123,6 +1125,7 @@ Solutions and practice problems for competitive programming contests.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/lidyademerw/competitive-programming/tree/master/0547-number-of-provinces) |
+| [0841-keys-and-rooms](https://github.com/lidyademerw/competitive-programming/tree/master/0841-keys-and-rooms) |
 ## Tournament Sort
 |  |
 | ------- |
