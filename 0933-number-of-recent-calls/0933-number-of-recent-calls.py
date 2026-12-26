@@ -1,9 +1,7 @@
 class RecentCounter:
 
     def __init__(self):
-        self.recent=deque()
-        
-
+        self.recent=deque()     
     def ping(self, t: int) -> int:
         self.recent.append(t)
         while self.recent[0]<t-3000:
