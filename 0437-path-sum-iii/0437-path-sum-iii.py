@@ -6,25 +6,25 @@
 #         self.right = right
 class Solution:
     def pathSum(self, root: TreeNode | None, targetSum: int) -> int:
-        x={}
-        x[0]=1
-        def dfs(root,currentSum):
-            if not root:
+        def path(root,targetSum):
+            if root is None:
                 return 0
-            currentSum+=root.val
-            pathsum=0
-            y=currentSum-targetSum
-            if y in x:
-                pathsum+=x[y]
-            if currentSum in x:
-                x[currentSum]+=1
-            else:
-                x[currentSum]=1
-            pathsum+=dfs(root.left,currentSum)
-            pathsum+=dfs(root.right,currentSum)
-            x[currentSum]-=1
-            return pathsum
-        return dfs(root,0)
+            res=0    
+            if root.val ==targetSum:
+                res+=1
+            res+=path(root.left,targetSum-root.val)
+            res+=path(root.right,targetSum-root.val)
+            return res
+        if root is None:
+            return 0
+        return self.pathSum(root.left,targetSum) + path(root,targetSum) + self.pathSum(root.right,targetSum)
+        
+
+
+        
+
+
+    
 
 
         
