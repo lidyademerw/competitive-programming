@@ -801,6 +801,7 @@ Solutions and practice problems for competitive programming contests.
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/lidyademerw/competitive-programming/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/lidyademerw/competitive-programming/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
@@ -999,6 +1000,7 @@ Solutions and practice problems for competitive programming contests.
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/lidyademerw/competitive-programming/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/lidyademerw/competitive-programming/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/lidyademerw/competitive-programming/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/lidyademerw/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
@@ -1138,6 +1140,7 @@ Solutions and practice problems for competitive programming contests.
 | ------- |
 | [0547-number-of-provinces](https://github.com/lidyademerw/competitive-programming/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/lidyademerw/competitive-programming/tree/master/0841-keys-and-rooms) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/lidyademerw/competitive-programming/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 ## Tournament Sort
 |  |
 | ------- |
