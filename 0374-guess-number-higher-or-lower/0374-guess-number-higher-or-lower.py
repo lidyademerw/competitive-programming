@@ -9,17 +9,16 @@ class Solution:
     def guessNumber(self, n: int) -> int:
         low=1
         high=n
-        while low < high:
-            mid=(low + high)//2
+        while low<high:
+            mid=(low+high)//2
             pick=guess(mid)
-            if pick == 0 :
+            if pick==0:
                 return mid
             elif pick==1:
                 low=mid+1
             else:
                 high=mid-1
         return low
-
 
 
 
