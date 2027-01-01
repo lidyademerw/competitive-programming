@@ -2,14 +2,13 @@ class StockSpanner:
 
     def __init__(self):
         self.stack=[]
-        
-
+    
     def next(self, price: int) -> int:
         span=1
-        while len(self.stack)>0 and self.stack[-1][0]<=price:
-            x=self.stack.pop()
-            span+=x[1]
-        self.stack.append([price, span])
+        while self.stack and self.stack[-1][0]<=price:
+            s=self.stack.pop()
+            span+=s[1]
+        self.stack.append([price,span])
         return span
         
 
