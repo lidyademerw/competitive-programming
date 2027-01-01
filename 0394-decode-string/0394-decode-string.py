@@ -1,25 +1,19 @@
 class Solution:
     def decodeString(self, s: str) -> str:
-        self.ind=0
-        def decode():
-            k=0
-            res=""
-            while self.ind<len(s):
-                char=s[self.ind]
-                if char.isdigit():
-                    k=k*10+int(char)
-                    self.ind+=1
-                elif char=="[":
-                    self.ind+=1
-                    inside=decode()
-                    res+=inside*k
-                    k=0
-                elif char=="]":
-                    self.ind+=1
-                    return res
-                else:
-                    res+=char
-                    self.ind+=1
-            return res
-        return decode()
-      
+        stack=[]
+        for i in s:
+            if i!="]":
+                stack.append(i)
+            else:
+                res=""
+                while stack[-1]!="[":
+                    res=stack.pop() + res
+                stack.pop()
+                k=""
+                while stack and stack[-1].isdigit():
+                    k=stack.pop() + k
+                stack.append(int(k)*res)
+        return "".join(stack)
+
+
+        
