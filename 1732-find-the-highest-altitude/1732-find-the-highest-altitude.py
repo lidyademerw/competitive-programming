@@ -1,11 +1,7 @@
 class Solution:
-    def largestAltitude(self, gain: List[int]) -> int:
-        x=[0]
-        for i in range(len(gain)):
-            y=x[i]+ gain[i]
-            x.append(y)
-        return max(x)
-
-
-        
+    def largestAltitude(self, gain: list[int]) -> int:
+        prefix=[0]
+        for i in gain:
+            prefix.append(prefix[-1]+i)
+        return max(prefix)
         
