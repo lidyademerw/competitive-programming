@@ -326,6 +326,7 @@ Solutions and practice problems for competitive programming contests.
 | [0682-baseball-game](https://github.com/lidyademerw/competitive-programming/tree/master/0682-baseball-game) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/lidyademerw/competitive-programming/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0704-binary-search](https://github.com/lidyademerw/competitive-programming/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/lidyademerw/competitive-programming/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/lidyademerw/competitive-programming/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/lidyademerw/competitive-programming/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/lidyademerw/competitive-programming/tree/master/0739-daily-temperatures) |
@@ -656,6 +657,7 @@ Solutions and practice problems for competitive programming contests.
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/lidyademerw/competitive-programming/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/lidyademerw/competitive-programming/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/lidyademerw/competitive-programming/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/lidyademerw/competitive-programming/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/lidyademerw/competitive-programming/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/lidyademerw/competitive-programming/tree/master/1732-find-the-highest-altitude) |
